@@ -129,3 +129,13 @@ div.landing-page a {
     text-decoration: none;
     color: aqua;
 }
+
+section.top-page-projects {
+    height: auto;
+    min-height: 80vh;
+}
+
+div.landing-page-projects {
+    height: auto;
+    min-height: 65vh;
+}
