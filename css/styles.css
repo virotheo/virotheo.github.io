@@ -139,3 +139,23 @@ div.landing-page-projects {
     height: auto;
     min-height: 65vh;
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+section.top-page {
+    height: auto;
+    flex: 1;
+}
+
+div.landing-page {
+    height: auto;
+}
+
+footer {
+    height: auto;
+    padding: 20px 0;
+}
