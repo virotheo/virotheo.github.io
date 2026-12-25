@@ -21,7 +21,13 @@
             <h3 class="title">Alerte Au Pôle Nord de l'école 2600</h3>
             <h4 style="color: white;">Day 1</h4>
             <p style="color: white;">We need to find the true sender from an email then the name of the operation written in the attachment. We have a 'commande_cookies.eml' file. First, I open this file with the notepad. <img src="../ctfnoel2600-01.png" alt="screenshot of the .eml file opened with notepad" width="1000" height="400"> <br>
-            We learn that <b style="color: red;">Krampus</b> is the sender of the mail. This email include an attachment which can't be displayed in the Notepad app, so I open the 'commande_cookies.eml' file with Outlook. <img src="../ctfnoel2600-02.png" alt="screenshot of the .eml file opened with Outlook" width="1000" height="600"></p>
+            We learn that <b style="color: red;">Krampus</b> is the sender of the mail. This email include an attachment which can't be displayed in the Notepad app, so I open the 'commande_cookies.eml' file with Outlook. <img src="../ctfnoel2600-02.png" alt="screenshot of the .eml file opened with Outlook" width="1000" height="600"> <br> The 
+            operation name is 'operation-givre' so we now have the entire flag and the <b style="color: white;">1st Fragment which is ''0N_''.</b> The flag is <b>NOEL{krampus_operation-givre}</b></p>
+            <h4 style="color: white;">Day 2</h4>
+            <p style="color: white;">This day we have <a href="https://blizzard.ctfnoel.2600.eu/">this</a> website. <img src="../ctfnoel2600-03.png" alt="website of the 2nd day" width="1000" height="600"> <br> 
+                Nothing revelant appear at first sight however if we open the page source code with <b style="color: white;">CTRL + U</b> we see an important comment. <img src="../ctfnoel2600-04.png" alt="comment of the 2nd website" width="1000" height="600"> The admin panel is at /panneau-verglas. Once landing on the admin panel
+                 we see a message, we can't access to the admin panel because of our role set on ''guest''. <img src="../ctfnoel2600-05.png" alt="admin panel of day 2, refusing access" width="600" height="300"> <br> 
+                 We can edit the role cookie value in ''admin'' then refresh the page with <b style="color: white;">F5</b> : Flag : <b style="color: white;">NOEL{role_admin_cadeau_offert} - 2nd Fragment : N3_</b> </p>
         </div>
     </section>
     <footer>
