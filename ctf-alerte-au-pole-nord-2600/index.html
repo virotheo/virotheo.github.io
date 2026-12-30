@@ -31,7 +31,7 @@
                   Then refresh the page with <b style="color: white;">F5</b> : <img src="../ctfnoel2600-07.png" alt="admin panel access" width="700" height="300"> <br>
                    Flag : <b style="color: white;">NOEL{role_admin_cadeau_offert} - 2nd Fragment : N3_</b> </p>
             <h4 style="color: white;">Day 3</h4>
-            <p style="color: white;">We have a crypted message with Cesar crypt : <img src="../ctfnoel2600-08.png" alt="cesar crypted message of day 3"> <br>
+            <p style="color: white;">We have a crypted message with Cesar crypt : <img src="../ctfnoel2600-08.png" alt="cesar crypted message of day 3" width="800" height="600"> <br>
                 I know that this message is crypted with Cesar crypt so I put this message into decode's website then selecting Cesar cipher. <img src="../ctfnoel2600-09.png" alt="cesar crypted message uncrypted with decode website"> <br>
             Great! We now see the real message. We identify the interesting parts, with 9 moves to the right with each letters we switch to a crypted message to a readable message. Unlocking code : <b>NOEL{le_froid_est_de_retour} - 3th Fragment : P41</b> </p>
             <h4 style="color: white;">Day 4</h4>
@@ -42,10 +42,30 @@
             Voila! <b>Flag 4 : NOEL{noel_nest_pas_annule} - 4th Fragment : E_J</b></p>
             <h4 style="color: white;">Day 5 </h4>
             <p style="color: white;">This day we only have a picture of the shelter and we have to locate it. The flag is NOEL{city_name}. Let's dive into the metadatas in this picture, maybe they have not been deleted. If you use Kali Linux Exiftool is already installed. I prefer using in this demo an online website exiftool but the results
-                 are almost the same. I upload the picture on the <a href="https://exiftools.com/">website</a> and look at the location where the picture has been taken. <img src="../ctfnoel2600-14.png" alt="metadatad lookup"><br>
+                 are almost the same. I upload the picture on the <a href="https://exiftools.com/">website</a> and look at the location where the picture has been taken. <img src="../ctfnoel2600-14.png" alt="metadatad lookup" width="800" height="600"><br>
                 I can finally identify the city name : Rovaniemi and the 5th Fragment : 4M4 <b>Flag 5 : NOEL{rovaniemi} - 5th Fragment : 4M4</b></p>
             <h4 style="color: white;">Day 6</h4>
-            <p style="color: white;">Soon...</p>
+            <p style="color: white;">We have to restore the deleted files from a disk. We have a zip file. Let's unzip it : <img src="../ctfnoel2600-15.png" alt="unzipping the zip file"> <br>
+            We obtain a raw disk image : ''cle_usb.img''. <br> Photorec is a tool which allows us to recover deleted files from a disk. <br> Let's run this command : ''photorec cle_usb.img'' then select the right disk and finally press C when the destination is correct. <img src="../ctfnoel2600-16.png" alt="photorec1/6"> <br>
+            <img src="../ctfnoel2600-17.png" alt="photorec 2/6"> <br>
+            <img src="../ctfnoel2600-18.png" alt="photorec 3/6"> <br>
+            <img src="../ctfnoel2600-19.png" alt="photorec 4/6"> <br>
+            <img src="../ctfnoel2600-20.png" alt="photorec5/6"> <br>
+            <img src="../ctfnoel2600-21.png" alt="photorec 6/6"> <br>
+            We extracted the deleted files let's check the results in the recup_dir.1 folder. Photorec has recovered f0000053.png, we open it : <img src="../ctfnoel2600-22.png" alt="f0000053.png recovered"> <br>
+            <img src="../ctfnoel2600-23.png" alt="png flag of the day 6"> <br> 
+            <b>Flag 6 : NOEL{supprime_mais_pas_oublie} - 6th and last Fragment : 1S!</b></p>
+            <h4 style="color: white;">Day 7 (last day)</h4>
+            <p style="color: white;">This last day challenge is a recap of all the other challenges. If you didn't follow the other challenges please go watch them because we have already done the same thing. <br> So today we have a website which is composed of 5 mini-challenges. <br> In the 1st mini-challenge we find an encoded message :
+             "SWNpIFJ1ZG9scGgsIHJhZGlvIGRlIGJvcmQuIENvZGUgcmFkaW8gOiBuZXpfcXVpX2JyaWxsZQ==" <br>
+            I analis this weird message and get the real crypt method thanks to <a href="https://www.dcode.fr/identification-chiffrement">Decode Encryption Finder</a>. It is BASE64 we decode this encrypted message <a href="https://www.dcode.fr/code-base-64">here.</a> <img src="../ctfnoel2600-24.png" alt="1st mini challenge" width="700" height="500"> <br>
+            We get "nez_qui_brille" <br> <br> In the second challenge we have again a weird encrypted message. I do the same that is to say I put the message : "Vxc mn yjbbn mnb vxcndab : lqxlxujc_lqjdm. Brpwn : Ynyrw" in Decode Encryption Finder. The main results are Cesar Cipher. Same way, the message use a shift of 9 letters to the right, in order to decode 
+            the message you have de make the opposite that is a shift of 9 letters to the left for each letter. <img src="../ctfnoel2600-25.png" alt="2nd mini-challenge" width="700" height="500"> <br>
+            chocolat_chaud is the second answer. <br> <br> In the third challenge we must switch our badge name cookie to pilote. I press F12 then I go to the Storage part and I locate the cookie side and replace the old value to pilote. Then it works! <img src="../ctfnoel2600-26.png" alt="3th mini challenge" width="1100" height="500"> <br> 
+            In the fourth challenge we have a png file. Not like we previously saw, as I am on Kali Linux I will directly use exiftool in my terminal. I execute exiftool [png_file] then the metadatas appear. <img src="../ctfnoel2600-27.png" alt="4th mini-challenge" width="600" height="600"> <br>
+            Answer : etoile_polaire <br> <br> To achieve the last step we must gather all the fragments. After too much time wasted I built the secrete key : 0N_N3_P41E_J4M41S! <br> In french : ON NE PAIE JAMAIS, in english : WE NEVER PAY. <br> There it is!! <br> If all the winner users want to generate the victory certificate they must provide all the flags
+            from the old challenges... After 40 minutes to send the old flags from my Windows to my Kali Linux VM I finally gather all the flags :) <img src="../ctfnoel2600-28.png" alt="final step" width="700" height="500"> <br>
+            Thank you for reading my writeup and thank you to 2600 by making this CTF!</p>
         </div>
     </section>
     <footer>
